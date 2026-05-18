@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
+  <h2 style="color: #333;">Buyurtmangiz tasdiqlandi! 🎉</h2>
+  <p>Buyurtma ID: <strong>#{{orderId}}</strong></p>
+  <h3>Mahsulotlar:</h3>
+  <table style="width: 100%; border-collapse: collapse;">
+    {{#each items}}
+    <tr style="border-bottom: 1px solid #eee;">
+      <td style="padding: 10px;">{{this.name}}</td>
+      <td style="padding: 10px;">x{{this.quantity}}</td>
+      <td style="padding: 10px;">${{this.price}}</td>
+    </tr>
+    {{/each}}
+  </table>
+  <p style="font-size: 18px;"><strong>Jami: ${{total}}</strong></p>
+  <p>Yetkazib berish manzili: {{shippingAddress.fullAddress}}</p>
+  <p>Telefon: {{shippingAddress.phone}}</p>
+</body>
+</html>
